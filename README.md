@@ -1,5 +1,4 @@
 # ai-citation-intelligence
-
 A research-backed independent GEO (generative engine optimization) project checking how AI search platforms cite external sources across the B2B SaaS buyer journey. 
 
 # Objective
@@ -18,3 +17,14 @@ To understand how citation behavior varies across AI platforms, software categor
 - Software category heatmap
 - Buyer intent heatmap
 - Citation trends over time
+
+# Tech stack
+Python, Pandas, Plotly, Google Colab
+
+# Key findings
+- ChatGPT and Perplexity: Consistently high citation rates.
+- Claude: Citation presence spiked from 9% to 39.5%.
+- Google AIO: Citation rates fluctuated across collection windows.
+
+# Research note
+34 observations were excluded based on data quality criteria. Findings reflect observed citation behavior, not brand rankings, traffic, or conversions. 
