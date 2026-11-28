@@ -1,3 +1,4 @@
+
 # ai-citation-intelligence
 A research-backed independent GEO (generative engine optimization) project checking how AI search platforms cite external sources across the B2B SaaS buyer journey. 
 
@@ -12,12 +13,6 @@ To understand how citation behavior varies across AI platforms, software categor
 - 8 B2B SaaS categories
 - 3 collection windows
 
-# Analysis and Visualizations
-- Cross-platform citation benchmarks
-- Software category heatmap
-- Buyer intent heatmap
-- Citation trends over time
-
 # Tech stack
 Python, Pandas, Plotly, Google Colab
 
@@ -28,3 +23,18 @@ Python, Pandas, Plotly, Google Colab
 
 # Research note
 34 observations were excluded based on data quality criteria. Findings reflect observed citation behavior, not brand rankings, traffic, or conversions. 
+
+# Analysis and Visualizations
+- Cross-platform citation benchmarks
+- Software category heatmap
+- Buyer intent heatmap
+- Citation trends over time
+
+
+<img width="615" height="386" alt="Screenshot 2026-11-27 at 22 04 25" src="https://github.com/user-attachments/assets/ad2b8c40-2895-4a2e-b453-b757c48da81d" />
+
+<img width="568" height="385" alt="Screenshot 2026-11-27 at 22 04 42" src="https://github.com/user-attachments/assets/85577c30-7838-46b6-bfd7-a50c8bb4c9cf" />
+
+<img width="608" height="385" alt="Screenshot 2026-11-27 at 22 04 00" src="https://github.com/user-attachments/assets/62b4dd8d-106a-4409-a148-baf5651bbe18" />
+
+<img width="597" height="390" alt="Screenshot 2026-11-27 at 22 03 01" src="https://github.com/user-attachments/assets/fa02cd5f-ba6c-44c6-935d-b3bff8e574da" />
