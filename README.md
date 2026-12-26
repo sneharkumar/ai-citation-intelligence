@@ -1,5 +1,5 @@
 
-# AI Citation Intelligence
+# AI Citation Intelligence 
 A research-backed independent GEO (generative engine optimization) project checking how AI search platforms cite external sources across the B2B SaaS buyer journey. 
 
 # Objective
