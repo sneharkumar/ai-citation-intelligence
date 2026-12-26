@@ -31,6 +31,7 @@ Python, Pandas, Plotly, Google Colab
 - Buyer intent heatmap
 - Citation trends over time
 
+
 <img width="568" height="385" alt="Screenshot 2026-11-27 at 22 04 42" src="https://github.com/user-attachments/assets/85577c30-7838-46b6-bfd7-a50c8bb4c9cf" />
 
 <img width="615" height="386" alt="Screenshot 2026-11-27 at 22 04 25" src="https://github.com/user-attachments/assets/ad2b8c40-2895-4a2e-b453-b757c48da81d" />
