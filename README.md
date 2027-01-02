@@ -38,3 +38,6 @@ Python, Pandas, Plotly, Google Colab
 <img width="608" height="385" alt="Screenshot 2026-11-27 at 22 04 00" src="https://github.com/user-attachments/assets/62b4dd8d-106a-4409-a148-baf5651bbe18" />
 
 <img width="597" height="390" alt="Screenshot 2026-11-27 at 22 03 01" src="https://github.com/user-attachments/assets/fa02cd5f-ba6c-44c6-935d-b3bff8e574da" />
+
+# Substack article: 
+https://lastclick.substack.com/p/i-ran-2400-ai-searches-just-to-see?r=9ke736&utm_campaign=post-expanded-share&utm_medium=post%20viewer
