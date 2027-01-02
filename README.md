@@ -5,7 +5,6 @@ A research-backed independent GEO (generative engine optimization) project check
 # Objective
 To understand how citation behavior varies across AI platforms, software categories, buyer intents, and collection windows to inform GEO and content strategy. 
 
-
 # Dataset
 - 2,400 collected observations
 - 2,366 eligible responses
